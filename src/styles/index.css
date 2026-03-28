@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: #fafafa;
+  color: #1a1a1a;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', system-ui, sans-serif;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-rented-500 text-white px-6 py-3 rounded-xl font-medium 
+           hover:bg-rented-600 transition-all duration-200 
+           active:scale-[0.98] shadow-lg shadow-rented-500/25;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-gray-800 px-6 py-3 rounded-xl font-medium 
+           border border-gray-200 hover:border-gray-300 
+           hover:bg-gray-50 transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl border border-gray-100 
+           shadow-sm hover:shadow-md transition-shadow duration-200;
+  }
+
+  .input {
+    @apply w-full px-4 py-3 rounded-xl border border-gray-200 
+           focus:border-rented-500 focus:ring-2 focus:ring-rented-500/20 
+           outline-none transition-all duration-200;
+  }
+
+  .category-pill {
+    @apply px-4 py-2 rounded-full text-sm font-medium 
+           transition-all duration-200 cursor-pointer;
+  }
+
+  .category-pill-active {
+    @apply bg-rented-500 text-white;
+  }
+
+  .category-pill-inactive {
+    @apply bg-gray-100 text-gray-600 hover:bg-gray-200;
+  }
+}
